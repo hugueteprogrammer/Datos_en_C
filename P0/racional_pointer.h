@@ -6,9 +6,11 @@ struct Data {
     int num;
     int den;
 };
+
 Racional createRacional(int num, int den);
 int numerador(Racional r);
 int denominador(Racional r);
 Racional suma(Racional r1, Racional r2);
+void deleteRacional(Racional r);
 
-#endif //RACIONAL_POINTER_H
+#endif // RACIONAL_POINTER_H
