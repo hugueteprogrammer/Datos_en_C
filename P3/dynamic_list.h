@@ -1,21 +1,15 @@
 /*
- * TITLE: PROGRAMMING II LABS
- * SUBTITLE: Practical 3
- * AUTHOR 1: ***************************** LOGIN 1: **********
- * AUTHOR 2: ***************************** LOGIN 2: **********
- * GROUP: *.*
- * DATE: ** / ** / **
+ * AUTHOR 1: Victor Devesa Fernández
+ * AUTHOR 2: Hugo Fernández Hernández 
  */
 
 #ifndef DYNAMIC_LIST_H
 #define DYNAMIC_LIST_H
-
-#include "types.h"
-
 #define LNULL NULL
+
 #include "types.h"
-#include "stdbool.h"
-#include "stddef.h"
+#include <stdbool.h>
+#include <stddef.h>
 
 typedef struct tNode *tPosL;
 struct tNode {

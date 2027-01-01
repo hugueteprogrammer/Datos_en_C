@@ -1,3 +1,8 @@
+/*
+ * AUTHOR 1: Victor Devesa Fernández
+ * AUTHOR 2: Hugo Fernández Hernández 
+ */
+
 #ifndef PRO2_2024_P3_TYPES_H
 #define PRO2_2024_P3_TYPES_H
 

@@ -1,10 +1,6 @@
 /*
- * TITLE: PROGRAMMING II LABS
- * SUBTITLE: Practical 3
- * AUTHOR 1: ***************************** LOGIN 1: **********
- * AUTHOR 2: ***************************** LOGIN 2: **********
- * GROUP: *.*
- * DATE: ** / ** / **
+ * AUTHOR 1: Victor Devesa Fernández
+ * AUTHOR 2: Hugo Fernández Hernández 
  */
 
 #include "static_list.h"
@@ -20,6 +16,7 @@ bool isEmptyList(tList L) {
 }
 
 tPosL first(tList L) {
+    (void)L;
     return 0;
 }
 
@@ -36,7 +33,8 @@ tPosL next(tPosL p, tList L) {
     }
 }
 
-tPosL previous (tPosL p, tList L) {
+tPosL previous(tPosL p, tList L) {
+    (void)L;
     return --p;
 }
 

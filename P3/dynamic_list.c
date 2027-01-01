@@ -1,10 +1,6 @@
 /*
- * TITLE: PROGRAMMING II LABS
- * SUBTITLE: Practical 3
- * AUTHOR 1: ***************************** LOGIN 1: **********
- * AUTHOR 2: ***************************** LOGIN 2: **********
- * GROUP: *.*
- * DATE: ** / ** / **
+ * AUTHOR 1: Victor Devesa Fernández
+ * AUTHOR 2: Hugo Fernández Hernández 
  */
 
 #include "dynamic_list.h"
@@ -43,7 +39,8 @@ tPosL last(tList L){
     return p;
 }
 
-tPosL next(tPosL p, tList L){
+tPosL next(tPosL p, tList L) {
+    (void)L;
     return p->next;
 }
 
@@ -101,11 +98,13 @@ void deleteAtPosition (tPosL p, tList* L){
     free(p);
 }
 
-tItemL getItem (tPosL p, tList L){
+tItemL getItem(tPosL p, tList L) {
+    (void)L;
     return p->data;
 }
 
-void updateItem (tItemL d, tPosL p, tList* L){
+void updateItem(tItemL d, tPosL p, tList* L) {
+    (void)L;
     p->data = d;
 }
 
