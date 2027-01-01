@@ -1,3 +1,8 @@
+/*
+ * AUTHOR 1: Victor Devesa Fernández
+ * AUTHOR 2: Hugo Fernández Hernández 
+ */
+
 #ifndef BID_STACK_H
 #define BID_STACK_H
 #include "types.h"

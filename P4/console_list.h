@@ -1,10 +1,15 @@
-#ifndef STATIC_LIST_H
-#define STATIC_LIST_H
+/*
+ * AUTHOR 1: Victor Devesa Fernández
+ * AUTHOR 2: Hugo Fernández Hernández 
+ */
+
+#ifndef CONSOLE_LIST_H
+#define CONSOLE_LIST_H
 #define MAX 25
 #define LNULL -1
 #include "types.h"
 #include "bid_stack.h"
-#include "stdbool.h"
+#include <stdbool.h>
 
 typedef struct tItemL {
  tUserId seller;

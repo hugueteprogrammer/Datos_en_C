@@ -12,7 +12,7 @@ test_bid_stack
 *.a
 *.so
 *.dSYM/
-cmake-build-*/
+bin/
 
 # Salidas generadas por script.sh
 *_Static.txt

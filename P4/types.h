@@ -1,9 +1,12 @@
+/*
+ * AUTHOR 1: Victor Devesa Fernández
+ * AUTHOR 2: Hugo Fernández Hernández 
+ */
+
 #ifndef PRO2_2024_P4_TYPES_H
 #define PRO2_2024_P4_TYPES_H
 
-
 #define NAME_LENGTH_LIMIT 10
-
 
 typedef char tUserId[NAME_LENGTH_LIMIT];
 
@@ -14,6 +17,5 @@ typedef enum {nintendo, sega} tConsoleBrand;
 typedef float tConsolePrice;
 
 typedef int tBidCounter;
-
 
 #endif //PRO2_2024_P4_TYPES_H
