@@ -10,8 +10,12 @@
 
 #define MAX_BUFFER 255
 
+#ifdef DYNAMIC_LIST
 #include "dynamic_list.h"
+#endif
+#ifdef STATIC_LIST
 #include "static_list.h"
+#endif
 
 tConsoleBrand cambioparam(char *param3) {
     if (strcmp(param3, "nintendo") == 0) {
