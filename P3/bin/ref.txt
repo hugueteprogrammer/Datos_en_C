@@ -1,0 +1,16 @@
+( )
+( c3 price 100.00 )
+( c1 price 100.00 c3 price 100.00 )
+( c1 price 100.00 c3 price 100.00 c5 price 100.00 )
+( c1 price 100.00 c2 price 100.00 c3 price 100.00 c5 price 100.00 )
+( c1 price 100.00 c2 price 100.00 c3 price 100.00 c4 price 100.00 c5 price 100.00 )
+c33 Not found
+c3
+c3
+( c1 price 100.00 c2 price 100.00 c3 price 500.00 c4 price 100.00 c5 price 100.00 )
+( c1 price 100.00 c3 price 500.00 c4 price 100.00 c5 price 100.00 )
+( c1 price 100.00 c3 price 500.00 c5 price 100.00 )
+( c3 price 500.00 c5 price 100.00 )
+( c3 price 500.00 )
+( )
+( c4 price 100.00 )

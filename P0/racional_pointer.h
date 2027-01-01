@@ -1,0 +1,14 @@
+#ifndef RACIONAL_POINTER_H
+#define RACIONAL_POINTER_H
+
+typedef struct Data* Racional;
+struct Data {
+    int num;
+    int den;
+};
+Racional createRacional(int num, int den);
+int numerador(Racional r);
+int denominador(Racional r);
+Racional suma(Racional r1, Racional r2);
+
+#endif //RACIONAL_POINTER_H
