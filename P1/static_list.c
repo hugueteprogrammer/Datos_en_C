@@ -1,11 +1,8 @@
 /*
- * TITLE: PROGRAMMING II LABS
- * SUBTITLE: Practical 1
- * AUTHOR 1: Victor Devesa Fernández LOGIN 1: v.devesa
- * AUTHOR 2: Hugo Fernández Hernández LOGIN 2: hugo.fernandez.hernandez
- * GROUP: 4.1
- * DATE: 21 / 03 / 25
+ * AUTHOR 1: Victor Devesa Fernández
+ * AUTHOR 2: Hugo Fernández Hernández 
  */
+
 #include <string.h>
 #include "static_list.h"
 
@@ -35,9 +32,9 @@ tPosL next(tPosL p, tList L) {
  return p+1;
 }
 
-tPosL previous (tPosL p, tList L) {
- return p-1; //Se devuelve la posición anterior. Se puede hacer puesto que si estamos en la última posición se devolverá
-             //LNULL que está igualado a -1
+tPosL previous(tPosL p, tList L) {
+    (void)L;
+    return p - 1;
 }
 
 bool insertItem (tItemL d, tPosL p, tList* L) {

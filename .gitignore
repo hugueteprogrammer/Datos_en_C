@@ -1,0 +1,29 @@
+# Ejecutables de las prácticas
+racional
+main
+test
+*.out
+*.exe
+
+# Ficheros objeto y de compilación
+*.o
+*.a
+*.so
+*.dSYM/
+cmake-build-*/
+
+# Salidas generadas por script.sh
+*_Static.txt
+*_Dynamic.txt
+*_diff.txt
+
+# Depuración y Valgrind
+vgcore.*
+core
+
+# Entorno y editores
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store

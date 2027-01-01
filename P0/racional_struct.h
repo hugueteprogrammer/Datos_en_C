@@ -1,3 +1,8 @@
+/*
+ * AUTHOR 1: Victor Devesa Fernández
+ * AUTHOR 2: Hugo Fernández Hernández 
+ */
+
 #ifndef RACIONAL_STRUCT_H
 #define RACIONAL_STRUCT_H
 

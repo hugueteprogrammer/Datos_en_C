@@ -1,10 +1,6 @@
 /*
- * TITLE: PROGRAMMING II LABS
- * SUBTITLE: Practical 1
- * AUTHOR 1: Victor Devesa Fernández LOGIN 1: v.devesa
- * AUTHOR 2: Hugo Fernández Hernández LOGIN 2: hugo.fernandez.hernandez
- * GROUP: 4.1
- * DATE: 21 / 03 / 25
+ * AUTHOR 1: Victor Devesa Fernández
+ * AUTHOR 2: Hugo Fernández Hernández 
  */
 
 #include "dynamic_list.h"
@@ -41,12 +37,12 @@ tPosL next(tPosL p, tList L) {
 }
 
 tPosL previous(tPosL p, tList L) {
-  tPosL q;
-  if(p==L || L==NULL) { //Si la lísta está vacía o p coincide con la primera posición no hay posición previa
-    return NULL;
-  }
-  for(q=L; q->next!=LNULL && q->next!=p;q=q->next); //Vamos actualizando el valor de q desde la primera posición hasta que
-  return q;                                         //la siguiente posición a q sea p o hasta llegar al final de la lísta
+    tPosL q;
+    if (p == L || L == LNULL) {
+        return LNULL;
+    }
+    for (q = L; q->next != LNULL && q->next != p; q = q->next);
+    return q;
 }
 
 bool insertItem(tItemL d, tPosL p, tList* L) {
@@ -78,6 +74,7 @@ bool insertItem(tItemL d, tPosL p, tList* L) {
   }
   return true;
 }
+
 void deleteAtPosition (tPosL p, tList* L) {
   tPosL q;
   if(p==*L) { //La posición que queremos borrar es la primera de la lista
@@ -98,13 +95,17 @@ free(p);
 }
 
 tItemL getItem(tPosL p, tList L) {
-  return p->data;
+    (void)L;
+    return p->data;
 }
-void updateItem (tItemL d, tPosL p, tList* L) {
-  if (p != LNULL) { //mientras no sea una posicion no válida, se podrá actualizar
-    p->data = d;
-  }
+
+void updateItem(tItemL d, tPosL p, tList* L) {
+    (void)L;
+    if (p != LNULL) {
+        p->data = d;
+    }
 }
+
 tPosL findItem (tConsoleId Id, tList L) {
   tPosL p;
   for (p = L; p != LNULL; p = p->next) { //Vamos actualizando la posición de p desde la primera de la lista hasta el final

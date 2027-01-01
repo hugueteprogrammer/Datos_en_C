@@ -1,10 +1,6 @@
 /*
- * TITLE: PROGRAMMING II LABS
- * SUBTITLE: Practical 1
- * AUTHOR 1: Victor Devesa Fernández LOGIN 1: v.devesa
- * AUTHOR 2: Hugo Fernández Hernández LOGIN 2: hugo.fernandez.hernandez
- * GROUP: 4.1
- * DATE: 21 / 03 / 25
+ * AUTHOR 1: Victor Devesa Fernández
+ * AUTHOR 2: Hugo Fernández Hernández 
  */
 
 #ifndef STATIC_LIST_H
@@ -12,7 +8,7 @@
 #define MAX 25
 #define LNULL -1
 #include "types.h"
-#include "stdbool.h"
+#include <stdbool.h>
 
 typedef int tPosL;
 typedef struct {
