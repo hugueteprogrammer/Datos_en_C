@@ -1,10 +1,6 @@
 /*
- * TITLE: PROGRAMMING II LABS
- * SUBTITLE: Practical 2
- * AUTHOR 1: Fernández Hernández, Hugo LOGIN 1: hugo.fernandez.hernandez
- * AUTHOR 2: Devesa Fernández, Víctor LOGIN 2: v.devesa
- * GROUP: 4.1
- * DATE: 02 / 05 / 25
+ * AUTHOR 1: Victor Devesa Fernández
+ * AUTHOR 2: Hugo Fernández Hernández 
  */
 
 #ifndef BID_STACK_H

@@ -1,3 +1,8 @@
+/*
+ * AUTHOR 1: Victor Devesa Fernández
+ * AUTHOR 2: Hugo Fernández Hernández 
+ */
+
 #include <stdio.h>
 #include <string.h>
 #include <stdbool.h>

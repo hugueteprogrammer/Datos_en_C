@@ -1,10 +1,6 @@
 /*
- * TITLE: PROGRAMMING II LABS
- * SUBTITLE: Practical 2
- * AUTHOR 1: Fernández Hernández, Hugo LOGIN 1: hugo.fernandez.hernandez
- * AUTHOR 2: Devesa Fernández, Víctor LOGIN 2: v.devesa
- * GROUP: 4.1
- * DATE: 02 / 05 / 25
+ * AUTHOR 1: Victor Devesa Fernández
+ * AUTHOR 2: Hugo Fernández Hernández 
  */
 
 #include "console_list.h"
@@ -41,12 +37,12 @@ tPosL next(tPosL p, tList L) {
 }
 
 tPosL previous(tPosL p, tList L) {
-  tPosL q;
-  if(p==L || L==NULL) { //Si la lísta está vacía o p coincide con la primera posición no hay posición previa
-    return NULL;
-  }
-  for(q=L; q->next!=LNULL && q->next!=p;q=q->next); //Vamos actualizando el valor de q desde la primera posición hasta que
-  return q;                                         //la siguiente posición a q sea p o hasta llegar al final de la lísta
+    tPosL q;
+    if (p == L || L == LNULL) {
+        return LNULL;
+    }
+    for (q = L; q->next != LNULL && q->next != p; q = q->next);
+    return q;
 }
 
 bool insertItem(tItemL d, tList* L) {
@@ -75,6 +71,7 @@ bool insertItem(tItemL d, tList* L) {
   }
   return true;
 }
+
 void deleteAtPosition (tPosL p, tList* L) {
   tPosL q;
 
@@ -94,14 +91,19 @@ void deleteAtPosition (tPosL p, tList* L) {
   } //En este caso el nodo que vamos a eliminar es p next pero a efectos prácticos es como eliminar p ya que p ahora es una copia exacta de p next
   free(p);
 }
+
 tItemL getItem(tPosL p, tList L) {
-  return p->data;
+    (void)L;
+    return p->data;
 }
-void updateItem (tItemL d, tPosL p, tList* L) {
-  if (p != LNULL) { //mientras no sea una posicion no válida, se podrá actualizar
-    p->data = d;
-  }
+
+void updateItem(tItemL d, tPosL p, tList* L) {
+    (void)L;
+    if (p != LNULL) {
+        p->data = d;
+    }
 }
+
 tPosL findItem (tConsoleId Id, tList L) {
   tPosL p;
 
